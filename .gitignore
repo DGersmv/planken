@@ -1,0 +1,93 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Bb]uilds/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Visual Studio code coverage results
+*.coverage
+*.coveragexml
+
+# NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin
+$RECYCLE.BIN/
+
+# VS Code directories
+.vscode/
+
+# Office temporary files
+~$*
+
+# VSTO specific
+*.vsto
+*.manifest
+*.pdb
+*.pfx
+*.TemporaryKey.pfx
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+
+# Keep source files
+!*.cs
+!*.csproj
+!*.sln
+!*.resx
+!*.xml
+!*.md
+!*.ps1
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+
+# But exclude compiled resources
+*.resources
+
+# Keep photo folder structure but ignore compiled copies
+!photo/
+photo/**/*.png
+!bin/Debug/photo/
+
