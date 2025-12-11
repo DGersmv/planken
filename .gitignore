@@ -86,8 +86,7 @@ $RECYCLE.BIN/
 # But exclude compiled resources
 *.resources
 
-# Keep photo folder structure but ignore compiled copies
+# Keep photo folder and images
 !photo/
-photo/**/*.png
-!bin/Debug/photo/
+!photo/**
 
